@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SupportDesk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#start">SupportDesk</a>
+      <nav class="desktop-nav" aria-label="Основное меню">
+        <a href="#workflow">Порядок работы</a>
+        <a href="#questions">Вопросы</a>
+      </nav>
+      <details class="mobile-menu">
+        <summary>Меню</summary>
+        <nav aria-label="Основное меню">
+          <a href="#workflow">Порядок работы</a>
+          <a href="#questions">Вопросы</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="container" id="start">
+    <h1>Заявки в техподдержку</h1>
+
+    <section class="page-section" id="workflow" aria-labelledby="workflow-title">
+      <h2 id="workflow-title">Порядок работы</h2>
+      <fieldset class="steps" aria-label="Этапы заявки">
+        <input type="radio" name="step" id="step-create" checked>
+        <input type="radio" name="step" id="step-review">
+        <input type="radio" name="step" id="step-close">
+        <div class="step-controls">
+          <label for="step-create">Заявка</label>
+          <label for="step-review">Проверка</label>
+          <label for="step-close">Решение</label>
+        </div>
+        <div class="step-content">
+          <article>
+            <h3>Опишите проблему</h3>
+            <p>Укажите, где возникла ошибка и что вы увидели на экране. Если проблема повторяется, перечислите шаги до ошибки.</p>
+          </article>
+          <article>
+            <h3>Дождитесь ответа</h3>
+            <p>После проверки оператор ответит в заявке. Если понадобятся подробности, он попросит их в комментариях.</p>
+          </article>
+          <article>
+            <h3>Проверьте решение</h3>
+            <p>Повторите действия, при которых возникала ошибка. Если всё работает, закройте заявку.</p>
+          </article>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="page-section" id="questions" aria-labelledby="questions-title">
+      <h2 id="questions-title">Частые вопросы</h2>
+      <div class="questions">
+        <details>
+          <summary>Что приложить к заявке?</summary>
+          <p>Приложите скриншот ошибки и укажите устройство и браузер.</p>
+        </details>
+        <details>
+          <summary>Где посмотреть статус?</summary>
+          <p>Статус указан рядом с номером заявки.</p>
+        </details>
+        <details>
+          <summary>Что делать, если ошибка повторилась?</summary>
+          <p>Напишите в комментариях к той же заявке, на каком шаге ошибка повторилась.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

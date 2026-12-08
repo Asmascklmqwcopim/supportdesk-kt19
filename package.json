@@ -1,0 +1,10 @@
+{
+  "name": "supportdesk-kt19",
+  "private": true,
+  "scripts": {
+    "build": "sass --no-source-map src/style.scss docs/style.css"
+  },
+  "devDependencies": {
+    "sass": "1.108.2"
+  }
+}
